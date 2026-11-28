@@ -1,4 +1,10 @@
 # ipupdater
+
+> [!WARNING]
+> **This project is no longer maintained.** The repository is archived and
+> will not receive updates, bug fixes or dependency upgrades. Feel free to
+> fork it if you still need it.
+
 This program behaves like a DynDNS service for your own domain. It checks if your (dynamic) 
 IP has changed and updates it as soon as differs from the set ip. 
 https://api.ipify.org is used for getting your actual (dynamic) ip address. 
